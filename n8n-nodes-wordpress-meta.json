@@ -1,0 +1,22 @@
+{
+  "name": "n8n-nodes-wordpress-postmeta",
+  "version": "1.0.0",
+  "description": "n8n community node for updating WordPress post meta",
+  "license": "MIT",
+  "main": "dist/nodes/WordpressUpdateMeta.node.js",
+  "keywords": ["n8n-community-node-package"],
+  "files": ["dist"],
+  "n8n": {
+    "nodes": ["dist/nodes/WordpressUpdateMeta.node.js"]
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "n8n-workflow": "^1.0.0",
+    "n8n-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
